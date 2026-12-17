@@ -24,7 +24,7 @@
 | **Invalid inputs and error conditions** | Validation (`422`), conflict (`409`), forbidden (`403`), not found (`404`), SQL injection / wildcard escaping (`test_edge_cases_security.py`), invalid uploads | **PASS** |
 | **Deployed application workflows** | Verified live production deployment at [`https://rockstarz.tech`](https://rockstarz.tech) (`/`, `/api/v1/health`, `/api/v1/meta`, `/api/v1/guidance-areas`, `/api/v1/public/experiences`) | **PASS** |
 | **Regression testing** | Full re-execution of unit suite + live PostgreSQL API functional & E2E suites + frontend production build after final defects fixed | **PASS** |
-| **Record defects and retest fixes** | Logged in [Defect and Retest Register](defects-and-retest-records.md) (`D-M4-01` through `D-M4-05`) | **PASS** |
+| **Record defects and retest fixes** | Logged in [Defect and Retest Register](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/testing/defects-and-retest-records.md) (`D-M4-01` through `D-M4-05`) | **PASS** |
 
 ---
 
@@ -33,9 +33,9 @@
 | Suite | Environment | Total | Passed | Failed | Evidence Output |
 |---|---|---|---|---|---|
 | **Backend Unit & Contract Suite** (`backend/tests/`) | FastAPI `TestClient` + mocked SQLAlchemy `Session` | 72 | 72 | 0 | `python -m pytest -v` |
-| **API Functional Suite** (`testing/api_functional/`) | Live Uvicorn + PostgreSQL (Alembic `0001`→`0011`) | 100 | 100 | 0 | [testing/test_cases.csv](../../testing/test_cases.csv) (`235` logged checks incl. header) |
+| **API Functional Suite** (`testing/api_functional/`) | Live Uvicorn + PostgreSQL (Alembic `0001`→`0011`) | 100 | 100 | 0 | [testing/test_cases.csv](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/testing/test_cases.csv) (`235` logged checks incl. header) |
 | **Independent Security & Transitions** (`testing/api_independent/test_*.py`) | Live Uvicorn + PostgreSQL | 10 | 10 | 0 | `testing/test_cases.csv` |
-| **Independent E2E Scenarios** (`testing/api_independent/scenarios/`) | Live Uvicorn + PostgreSQL | 213 | 213 | 0 | [e2e-report.md](../../testing/api_independent/scenarios/report/e2e-report.md) (`a530e12b`) |
+| **Independent E2E Scenarios** (`testing/api_independent/scenarios/`) | Live Uvicorn + PostgreSQL | 213 | 213 | 0 | [e2e-report.md](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/testing/api_independent/scenarios/report/e2e-report.md) (`a530e12b`) |
 | **Frontend Production Bundle** (`frontend/`) | Vite 5 + React 18 (`VITE_USE_MOCK=false`) | 1 | 1 | 0 | `frontend/dist/index.html` (`built in 8.04s`) |
 | **OpenAPI Endpoint Parity Check** | FastAPI OpenAPI schema vs `frontend/src/services/*.js` | 72 paths | 72 | 0 | `Mismatched frontend service endpoints: []` |
 

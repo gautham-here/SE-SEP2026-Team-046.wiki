@@ -25,7 +25,7 @@ The application is organized into the following major components:
 
 The following diagram illustrates the major components, their responsibilities, and their interactions.
 
-![Component Architecture Diagram](component-architecture.png)
+![Component Architecture Diagram](images/component-architecture.png)
 
 The frontend communicates with the backend through HTTPS using JSON-based API requests. The backend processes requests through its API and application service layers, accesses persistent data through the data access layer, and interacts with the PostgreSQL database.
 

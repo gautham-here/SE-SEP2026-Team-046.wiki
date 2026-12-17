@@ -6,12 +6,12 @@ Deployment architecture, Docker containerization, GitHub Actions CI/CD workflows
 
 ## 1. Reference Guides
 
-- [Root Docker Guide](../../DOCKER.md): Container architecture, multi-stage Dockerfiles, health checks, and Compose commands.
-- [Root CI/CD Guide](../../CI_CD.md): Branch protection checks, GitHub Secrets/Variables matrix, and failure reproduction steps.
-- [M4.7 & M4.8 Review & Submission Record](m4-7-and-m4-8-review-and-submission.md): Technical sign-off checklist (`#34`) and consolidated Milestone 4 submission index (`#35`).
-- [Workflow Definition — CI Pipeline](../../.github/workflows/ci.yml)
-- [Workflow Definition — Weekly Migration & Security Hygiene](../../.github/workflows/nightly-maintenance.yml)
-- [Dependabot Schedule](../../.github/dependabot.yml)
+- [Root Docker Guide](Docker-Setup): Container architecture, multi-stage Dockerfiles, health checks, and Compose commands.
+- [Root CI/CD Guide](CI-CD-Pipeline): Branch protection checks, GitHub Secrets/Variables matrix, and failure reproduction steps.
+- [M4.7 & M4.8 Review & Submission Record](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/deployment/m4-7-and-m4-8-review-and-submission.md): Technical sign-off checklist (`#34`) and consolidated Milestone 4 submission index (`#35`).
+- [Workflow Definition — CI Pipeline](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/.github/workflows/ci.yml)
+- [Workflow Definition — Weekly Migration & Security Hygiene](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/.github/workflows/nightly-maintenance.yml)
+- [Dependabot Schedule](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/.github/dependabot.yml)
 
 ---
 

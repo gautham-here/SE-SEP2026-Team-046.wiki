@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-with-tagline.png" alt="Rock Starz — Dazzling Towards Destiny" width="380" />
+  <img src="https://raw.githubusercontent.com/wiki/gautham-here/SE-SEP2026-Team-046/images/logo-with-tagline.png" alt="Rock Starz — Dazzling Towards Destiny" width="380" />
 </p>
 
 # Rock Starz – Student Mentoring and Career Support Platform
@@ -8,7 +8,7 @@
 > **Course Project**: Software Engineering (`SE-SEP2026`)  
 > **Version / Release**: `v1.0.0` | **Live Deployed Platform**: [`https://rockstarz.tech`](https://rockstarz.tech)  
 > **Platform Target**: IITM BS Degree Students  
-> **Quick Setup & Run Guide**: [`SETUP.md`](SETUP.md) | **Docker**: [`DOCKER.md`](DOCKER.md) | **CI/CD**: [`CI_CD.md`](CI_CD.md) | **User Guide**: [`docs/user-guide/README.md`](docs/user-guide/README.md)
+> **Quick Setup & Run Guide**: [`SETUP.md`](Setup-Guide) | **Docker**: [`DOCKER.md`](Docker-Setup) | **CI/CD**: [`CI_CD.md`](CI-CD-Pipeline) | **User Guide**: [`docs/user-guide/README.md`](User-Guide)
 
 ---
 
@@ -49,8 +49,8 @@ The platform is designed around a decoupled, modern client-server architecture:
 
 ### Component Architecture Overview
 
-![Component Architecture](docs/component-architecture/component-architecture.png)
-*Detailed architecture documentation: [`docs/component-architecture/component-architecture.md`](docs/component-architecture/component-architecture.md)*
+![Component Architecture](images/component-architecture.png)
+*Detailed architecture documentation: [`docs/component-architecture/component-architecture.md`](System-Architecture)*
 
 ### Technology Stack Summary
 
@@ -69,13 +69,13 @@ The platform is designed around a decoupled, modern client-server architecture:
 
 The database enforces integrity through relational constraints, foreign keys, and enumerated domain types.
 
-![Database Design](docs/database-design/database-design.png)
-*Detailed database documentation: [`docs/database-design/database-design.md`](docs/database-design/database-design.md)*  
-*SQL constraint specifications: [`docs/database-design/postgresql-constraints.sql`](docs/database-design/postgresql-constraints.sql)*
+![Database Design](images/database-design.png)
+*Detailed database documentation: [`docs/database-design/database-design.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/database-design/database-design.md)*  
+*SQL constraint specifications: [`docs/database-design/postgresql-constraints.sql`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/database-design/postgresql-constraints.sql)*
 
 ### UML Class Diagram
-![UML Class Diagram](docs/uml-class-diagram/uml-class-diagram.png)
-*Detailed class structure: [`docs/uml-class-diagram/uml-class-diagram.md`](docs/uml-class-diagram/uml-class-diagram.md)*
+![UML Class Diagram](images/uml-class-diagram.png)
+*Detailed class structure: [`docs/uml-class-diagram/uml-class-diagram.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/uml-class-diagram/uml-class-diagram.md)*
 
 ---
 
@@ -144,18 +144,18 @@ SE-SEP2026-Team-046/
 ```
 
 ### Key Documentation References
-- **Setup & Run Guide**: [`SETUP.md`](SETUP.md)
-- **Role-Based User Guide (Student / Mentor / Admin)**: [`docs/user-guide/README.md`](docs/user-guide/README.md)
-- **API Specification**: [`docs/backend/api-specification.md`](docs/backend/api-specification.md)
-- **Backend Guide**: [`backend/README.md`](backend/README.md) & [`docs/backend/README.md`](docs/backend/README.md)
-- **Frontend Guide**: [`frontend/README.md`](frontend/README.md) & [`docs/frontend/README.md`](docs/frontend/README.md)
-- **Database & Schema**: [`docs/backend/database.md`](docs/backend/database.md) & [`docs/database-design/database-design.md`](docs/database-design/database-design.md)
-- **Automation (Mail, OTP, Meet & Calendar)**: [`docs/automation/README.md`](docs/automation/README.md)
-- **Intelligent Features & Announcements**: [`docs/intelligent-features/README.md`](docs/intelligent-features/README.md)
-- **Testing & Integration Reports**: [`testing/README.md`](testing/README.md) & [`docs/testing/m4-1-and-m4-2-integration-report.md`](docs/testing/m4-1-and-m4-2-integration-report.md)
-- **Docker & Deployment Guide**: [`DOCKER.md`](DOCKER.md) & [`docs/deployment/README.md`](docs/deployment/README.md)
-- **CI/CD Pipeline**: [`CI_CD.md`](CI_CD.md)
-- **Scrum & Sprint Planning**: [`docs/scrum-planning/scrum-planning.md`](docs/scrum-planning/scrum-planning.md) & [`docs/kanban-board/kanban-board.md`](docs/kanban-board/kanban-board.md)
+- **Setup & Run Guide**: [`SETUP.md`](Setup-Guide)
+- **Role-Based User Guide (Student / Mentor / Admin)**: [`docs/user-guide/README.md`](User-Guide)
+- **API Specification**: [`docs/backend/api-specification.md`](API-Specification)
+- **Backend Guide**: [`backend/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/backend/README.md) & [`docs/backend/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/backend/README.md)
+- **Frontend Guide**: [`frontend/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/frontend/README.md) & [`docs/frontend/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/frontend/README.md)
+- **Database & Schema**: [`docs/backend/database.md`](Database-Design) & [`docs/database-design/database-design.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/database-design/database-design.md)
+- **Automation (Mail, OTP, Meet & Calendar)**: [`docs/automation/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/automation/README.md)
+- **Intelligent Features & Announcements**: [`docs/intelligent-features/README.md`](Intelligent-Features)
+- **Testing & Integration Reports**: [`testing/README.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/testing/README.md) & [`docs/testing/m4-1-and-m4-2-integration-report.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/testing/m4-1-and-m4-2-integration-report.md)
+- **Docker & Deployment Guide**: [`DOCKER.md`](Docker-Setup) & [`docs/deployment/README.md`](AWS-Deployment)
+- **CI/CD Pipeline**: [`CI_CD.md`](CI-CD-Pipeline)
+- **Scrum & Sprint Planning**: [`docs/scrum-planning/scrum-planning.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/scrum-planning/scrum-planning.md) & [`docs/kanban-board/kanban-board.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/docs/kanban-board/kanban-board.md)
 
 ---
 
@@ -163,10 +163,10 @@ SE-SEP2026-Team-046/
 
 The test suite validates compliance with functional requirements, state transitions, capacity constraints, and RBAC rules:
 
-![Authentication & Setup Test Run](testing/images/health_auth_img1.png)
+![Authentication & Setup Test Run](images/health_auth_img1.png)
 *Figure: Health check and user registration functional test suite execution.*
 
-![RBAC Authorization Validation](testing/images/rbac_auth_img1.png)
+![RBAC Authorization Validation](images/rbac_auth_img1.png)
 *Figure: Comprehensive RBAC matrix validation across Anonymous, Student, Mentor, and Admin roles.*
 
 ---

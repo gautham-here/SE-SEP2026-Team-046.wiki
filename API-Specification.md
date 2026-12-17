@@ -236,4 +236,4 @@ Retrieves in-app event notifications and updates read status.
 - `GET /admin/insights`: Administrator-only offline statistical model computing per-area supply-demand `pressure_index` & `gap_level`, slot `utilization_pct`, 30-day signup growth velocity, `underserved_skills` deficit matrix, recruitment priorities, and workshop suggestions.
 - `POST /notifications/broadcast`: Administrator-only announcement broadcaster supporting `target_role` (`ALL`, `STUDENT`, `MENTOR`) with in-app `ANNOUNCEMENT` notifications and optional HTML email delivery (`send_email: true`).
 
-*Full algorithmic & formula reference: [`docs/intelligent-features/README.md`](../intelligent-features/README.md)*
+*Full algorithmic & formula reference: [`docs/intelligent-features/README.md`](Intelligent-Features)*

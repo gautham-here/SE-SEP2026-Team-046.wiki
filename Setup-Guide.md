@@ -123,7 +123,7 @@ docker compose up -d --build
 docker compose --profile local-db up -d --build
 ```
 
-See [`DOCKER.md`](DOCKER.md) and [`docs/deployment/README.md`](docs/deployment/README.md) for container networking, AWS EC2 + RDS deployment, persistence, and troubleshooting.
+See [`DOCKER.md`](Docker-Setup) and [`docs/deployment/README.md`](AWS-Deployment) for container networking, AWS EC2 + RDS deployment, persistence, and troubleshooting.
 
 ---
 
@@ -175,4 +175,4 @@ cd frontend
 
 1. Keep `origin` pointed at your personal fork and `upstream` pointed at the team repository.
 2. Branch off `upstream/main`, test locally, push to `origin`, and open a Pull Request targeting `upstream`'s `main` branch.
-3. Never commit `backend/.env`, `frontend/.env`, database dumps, or real credentials. See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CI_CD.md`](CI_CD.md) for branch naming and CI workflow checks.
+3. Never commit `backend/.env`, `frontend/.env`, database dumps, or real credentials. See [`CONTRIBUTING.md`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/CONTRIBUTING.md) and [`CI_CD.md`](CI-CD-Pipeline) for branch naming and CI workflow checks.

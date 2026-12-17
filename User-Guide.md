@@ -12,7 +12,7 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
 3. Check your email inbox for the **6-digit verification OTP** sent by Rock Starz and enter it on `/verify-email` *(or request a fresh OTP anytime via **Resend code**)*.
 4. Sign in on `/login` (use **Forgot password** if you need an OTP password reset).
 
-![Registration and Email OTP Verification](../frontend/images/register-and-email-otp.png)
+![Registration and Email OTP Verification](images/register-and-email-otp.png)
 
 ### 1.2 Managing Your Student Profile & Resume Analyzer
 1. Open **My Profile** (`/student/profile`). Partial progress can be saved at any stage.
@@ -28,7 +28,7 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
 2. Switch between **Skill Matching** (guidance-area overlap score) and **Intelligent Matching** (TF-IDF + profile/skill/rating ranking with explanation banners on cards).
 3. Filter by **Guidance Area**, **Industry**, **Mentor Type**, **Mentoring Mode**, **Availability**, **Minimum Experience**, **Minimum Rating**, or keyword search (`q`), or bookmark candidates using the ribbon icon to compare via **Shortlisted**.
 
-![Student Mentor Discovery and Shortlist](../frontend/images/student-discovery-and-shortlist.png)
+![Student Mentor Discovery and Shortlist](images/student-discovery-and-shortlist.png)
 
 ### 1.4 Sending & Managing Mentoring Requests
 1. Click **View Profile** on a verified mentor and choose **Request Mentoring**.
@@ -47,7 +47,7 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
 2. **Calendar & Alerts:** Check **Calendar** (`/student/calendar`) for upcoming meets and due dates (click any item to jump to its workspace), and watch the **Notifications** bell for 5-minute pre-session reminders and administrator announcements.
 3. **Help & Support:** Open **Help & Support** (`/student/support`) to raise categorized tickets (with optional image/PDF attachments) and chat directly with Programme Admins (`RESOLVED` tickets reopen if you reply; `CLOSED` tickets stay locked).
 
-![Mentoring Workspace, Meets and Agenda Chat](../frontend/images/relationship-chat-and-meet.png)
+![Mentoring Workspace, Meets and Agenda Chat](images/relationship-chat-and-meet.png)
 
 ---
 
@@ -66,7 +66,7 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
    - **Goals & Session Notes:** Add/update goal statuses (`TODO`, `IN_PROGRESS`, `DONE`), record shared session notes (optionally auto-creating a Goal), and mark a relationship **`COMPLETED`** when finished.
    - **Mentor Feedback & Calendar:** View aggregated mentee feedback under **Feedback** (`/mentor/feedback`) and manage your full schedule in **Calendar** (`/mentor/calendar`).
 
-![Monthly Session Calendar Agenda](../frontend/images/calendar-monthly-agenda.png)
+![Monthly Session Calendar Agenda](images/calendar-monthly-agenda.png)
 
 ---
 
@@ -82,7 +82,7 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
    - Open **Notifications** (`/admin/notifications`) → **Broadcast Announcement** to publish updates to **All active users**, **Students only**, or **Mentors only** (with optional SMTP email delivery).
    - Open **Issues & Queries** (`/admin/support`) to inspect screenshots/PDF attachments, reply in-thread, and mark tickets `RESOLVED` or `CLOSED`.
 
-![Programme Admin Insights and Support Triage](../frontend/images/admin-insights-and-support.png)
+![Programme Admin Insights and Support Triage](images/admin-insights-and-support.png)
 
 ---
 
@@ -90,4 +90,4 @@ Step-by-step guide to using **Rock Starz** (`https://rockstarz.tech`) across all
 
 Authenticated Students and Mentors can also submit star ratings (`1.0–5.0`) and written reviews on the Landing & Explore pages; qualifying reviews appear cleanly in the community showcase while administrators see full public/internal feedback in **Reports & Insights**.
 
-![Landing Page and Community Experiences](../frontend/images/landing-and-experiences.png)
+![Landing Page and Community Experiences](images/landing-and-experiences.png)

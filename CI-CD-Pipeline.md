@@ -1,6 +1,6 @@
 # CI/CD Pipeline Guide – Rock Starz Platform
 
-This document describes the automated Continuous Integration (CI) pipeline configured in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) using GitHub Actions. The pipeline automates dependency installation, frontend production builds, backend unit tests, full API functional and independent integration tests, and Docker image build verification without performing automated deployment.
+This document describes the automated Continuous Integration (CI) pipeline configured in [`.github/workflows/ci.yml`](https://github.com/gautham-here/SE-SEP2026-Team-046/blob/main/.github/workflows/ci.yml) using GitHub Actions. The pipeline automates dependency installation, frontend production builds, backend unit tests, full API functional and independent integration tests, and Docker image build verification without performing automated deployment.
 
 ---
 
